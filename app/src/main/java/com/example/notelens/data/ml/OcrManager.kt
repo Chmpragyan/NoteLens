@@ -1,4 +1,4 @@
-package com.example.notelens.ml
+package com.example.notelens.data.ml
 
 import android.graphics.Bitmap
 import com.example.notelens.data.model.OcrResult

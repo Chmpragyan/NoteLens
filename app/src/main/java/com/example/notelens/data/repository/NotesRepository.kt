@@ -1,12 +1,10 @@
-package com.example.notelens.repository
+package com.example.notelens.data.repository
 
 import android.graphics.Bitmap
 import com.example.notelens.data.local.dao.NoteDao
 import com.example.notelens.data.local.entity.NoteEntity
-import com.smartnotes.ocr.data.local.dao.NoteDao
-import com.smartnotes.ocr.data.local.entity.NoteEntity
-import com.smartnotes.ocr.data.ml.OcrManager
-import com.smartnotes.ocr.data.ml.OcrResult
+import com.example.notelens.data.model.OcrResult
+import com.example.notelens.data.ml.OcrManager
 import kotlinx.coroutines.flow.Flow
 
 class NotesRepository(
